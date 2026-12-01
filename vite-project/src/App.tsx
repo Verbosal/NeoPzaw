@@ -1,5 +1,6 @@
 import React, {useState} from "react"
 import "bootstrap"
+import "./style.css"
 
 interface character {
     name : string,
