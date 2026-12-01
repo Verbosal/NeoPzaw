@@ -96,12 +96,12 @@ function CharacterForm({characters, setCharacters} : {characters : character[], 
     }
 
     function updateForm(event : React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) {
-        const element = event.currentTarget
+        const element = event.target
 
         setForm(previousForm => {
             return {
                 ...previousForm,
-                [element.name]: element.value
+                [element.name]: element.type == "checkbox" ? (element as HTMLInputElement).checked : element.value
             }
         })
 
